@@ -1,0 +1,7 @@
+{
+  "name": "Homework Hero",
+  "description": "An AI-powered homework companion that turns homework photos into interactive quizzes to identify weak spots and improve understanding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
